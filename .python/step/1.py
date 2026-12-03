@@ -20,7 +20,7 @@ if 0>1:
     print("GPT,Claude,Deepseek".replace('e','E',3))#最后参数一个为次数
     print("Python".split('t'))#分割字符串，以列表形式返回，返回值不包括分割的东西
 
-#列表
+#列表  list
 if 0>1:
     lis=[1,2,3,4,'a']
     print(lis[4])
@@ -50,10 +50,43 @@ if 0>1:
     print(li)
     li.reverse()#将列表倒置，不排序
 
-#列表推导式
-li=[] 
-[li.append(i) for i in range(1,11)]
-print(li)
-li=[] 
-[li.append(i) for i in range(1,11) if i % 2 != 0]
+#列表推导式 
+if 0>1:
+    li=[] 
+    [li.append(i) for i in range(1,11)]
+    print(li) 
+    li=[] 
+    [li.append(i) for i in range(1,11) if i % 2 != 0]
 
+#元组 tuple
+if 0>1:
+    tua=(1,2,3,'a')
+    print(type(tua))#元组不支持修改，只有一个元素时，元素末尾要加“，”号
+    #可用下标，和列表一样
+
+#字典 dict
+if 0>1:
+    dic={'name':'deepseek', 'age':'4'}
+    #键名唯一，会被后面覆盖
+    print(dic['name'])#不能通过下标，看未知名会报错
+    print(dic.get('age','不存在'))#看未知名会返回NONE，可以自定义返回值
+    dic['name']='GPT'#通过键名修改
+    dic['sex']='male'#名字不存在就新增键
+    del dic['sex']#删除键值对，不存在报错
+    #del dic#删除字典
+    dic.clear()#清空
+    dic={'name':'deepseek', 'age':'4','sex':'male'}
+    dic.pop('age')#删除键值对，不存在报错
+    late=dic.popitem()#弹出最后一个，返回元组
+    print(late)
+    dic={'name':'deepseek', 'age':'4','sex':'male'}
+    print(len(dic))#求长度，可用在列表，字符串
+    print(dic.keys())#取出键名
+    print(dic.values())#取出键值
+    print("\n")
+    [print(f'{k:<10}{v}') for k,v in dic.items()]
+
+#集合 set
+#if 0>1:
+#无序，且元素唯一，可用于去重
+s1={1,2,3,6,5}
